@@ -1,6 +1,6 @@
 # k-schema-fixture
 
-K0397 · 契约样本生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0397 · 契约样本生成 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 契约样本确定性生成器，根据字段契约声明生成合法 JSON 样本值（i64/str/bool/list），保障同输入重复生成字节完全一致并拒绝未知类型。
 
@@ -11,7 +11,7 @@ K0397 · 契约样本生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import schema_fixture;`：
 
 ```sh
-k add kense-labs/k-schema-fixture --version "^0.1.0"
+k add kense-labs/k-schema-fixture --version "^0.1.1"
 k lock
 k audit
 ```
