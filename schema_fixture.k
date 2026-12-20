@@ -1,7 +1,7 @@
 namespace schema_fixture;
 
 import std;
-import .internal.core;
+import .internal.schema_fixture_core;
 
 struct FixtureField {
     name:  u8[..23] = "",
@@ -28,7 +28,7 @@ fn sample_value(fields: const FixtureField[:], out: FixtureOut&) -> i64 {
         if f.name.len == 0 {
             return 1;
         }
-        let sample = core::default_literal(f.ftype[..]);
+        let sample = schema_fixture_core::default_literal(f.ftype[..]);
         if sample.len == 0 {
             return 2;
         }

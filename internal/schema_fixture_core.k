@@ -1,4 +1,4 @@
-namespace core;
+namespace schema_fixture_core;
 
 import std;
 
