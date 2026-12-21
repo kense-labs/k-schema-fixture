@@ -13,14 +13,14 @@ struct FixtureOut {
     count: i64       = 0,
 }
 
-fn fixture_diagnostic(rc: i64) -> const u8[:] {
+inline fn fixture_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_field_name"; }
     if rc == 2 { return "unknown_field_type"; }
     return "output_overflow";
 }
 
-fn sample_value(fields: const FixtureField[:], out: FixtureOut&) -> i64 {
+inline fn sample_value(fields: const FixtureField[:], out: FixtureOut&) -> i64 {
     out = FixtureOut { .. };
     var buf = str("{");
     for i in fields.len {
